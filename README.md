@@ -137,7 +137,7 @@ customer-churn-clv-prediction/
 
 ## Author
 
-**Name:** Your Name
+**Name:** Pravina S
 
 **Department:** Artificial Intelligence and Data Science
 
